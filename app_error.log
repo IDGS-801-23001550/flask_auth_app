@@ -1,0 +1,350 @@
+2026-03-24 19:04:35,187 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 19:04:35,187 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:04:35,187 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:04:35,198 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:04:35,198 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:04:35,198 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:04:35,198 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:04:35,198 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:04:35,198 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:04:35,198 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:04:35,283 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:04:35,283 INFO: [33mPress CTRL+C to quit[0m [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:05:06,963 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 19:05:06,965 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:05:06,967 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:05:06,971 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:05:06,972 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:05:06,972 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:05:06,972 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:05:06,972 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:05:06,972 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:05:06,977 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:05:07,039 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:05:07,039 INFO: [33mPress CTRL+C to quit[0m [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:07:08,783 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 19:07:08,803 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:07:08,803 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:07:08,803 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:07:08,803 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:07:08,810 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:07:08,810 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:07:08,810 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:07:08,810 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:07:08,810 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:07:08,873 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:07:08,873 INFO: [33mPress CTRL+C to quit[0m [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:09:17,468 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 19:09:17,472 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:17,472 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:17,479 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:17,479 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:17,479 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:17,479 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:17,479 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:17,479 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:17,479 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:17,578 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:09:17,578 INFO: [33mPress CTRL+C to quit[0m [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:09:17,578 INFO:  * Restarting with stat [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:09:18,348 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 19:09:18,348 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:18,361 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:18,364 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:18,364 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:18,364 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:18,364 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:18,364 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:18,364 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:18,364 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:09:18,428 WARNING:  * Debugger is active! [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:09:18,442 INFO:  * Debugger PIN: 422-388-170 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:09:34,682 INFO: 127.0.0.1 - - [24/Mar/2026 19:09:34] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:10:37,425 INFO: 127.0.0.1 - - [24/Mar/2026 19:10:37] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:10:43,345 INFO: 127.0.0.1 - - [24/Mar/2026 19:10:43] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:11:59,851 INFO: 127.0.0.1 - - [24/Mar/2026 19:11:59] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:12:25,157 INFO: 127.0.0.1 - - [24/Mar/2026 19:12:25] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:12:59,090 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 19:12:59,094 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:12:59,094 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:12:59,094 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:12:59,106 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:12:59,106 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:12:59,106 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:12:59,106 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:12:59,106 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:12:59,111 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:12:59,214 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:12:59,214 INFO: [33mPress CTRL+C to quit[0m [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:12:59,217 INFO:  * Restarting with stat [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:00,158 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 19:13:00,166 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:13:00,166 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:13:00,170 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:13:00,170 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:13:00,170 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:13:00,174 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:13:00,174 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:13:00,174 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:13:00,178 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 19:13:00,261 WARNING:  * Debugger is active! [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:00,261 INFO:  * Debugger PIN: 422-388-170 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:06,745 INFO: 127.0.0.1 - - [24/Mar/2026 19:13:06] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:08,547 INFO: 127.0.0.1 - - [24/Mar/2026 19:13:08] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:23,045 INFO: El usuario admin@example.com inicio sesion [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\auth.py:35]
+2026-03-24 19:13:23,048 INFO: 127.0.0.1 - - [24/Mar/2026 19:13:23] "[32mPOST /security/login HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:23,070 INFO: 127.0.0.1 - - [24/Mar/2026 19:13:23] "GET /profile HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:31,973 INFO: 127.0.0.1 - - [24/Mar/2026 19:13:31] "[32mGET /security/logout HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:31,984 INFO: 127.0.0.1 - - [24/Mar/2026 19:13:31] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:37,394 INFO: 127.0.0.1 - - [24/Mar/2026 19:13:37] "GET /security/register HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:52,953 WARNING: El usuario nmena60@gmail.com ya existe [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\auth.py:53]
+2026-03-24 19:13:52,956 INFO: 127.0.0.1 - - [24/Mar/2026 19:13:52] "[32mPOST /security/register HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:52,962 INFO: 127.0.0.1 - - [24/Mar/2026 19:13:52] "GET /security/register HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 19:13:56,633 INFO: 127.0.0.1 - - [24/Mar/2026 19:13:56] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:07:27,173 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 23:07:27,178 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:07:27,181 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:07:27,185 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:07:27,187 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:07:27,187 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:07:27,189 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:07:27,189 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:07:27,190 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:07:27,225 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:07:27,382 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:07:27,383 INFO: [33mPress CTRL+C to quit[0m [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:07:33,240 INFO: 127.0.0.1 - - [24/Mar/2026 23:07:33] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:07:37,795 INFO: 127.0.0.1 - - [24/Mar/2026 23:07:37] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:07:40,724 INFO: 127.0.0.1 - - [24/Mar/2026 23:07:40] "GET /security/register HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:07:43,781 INFO: 127.0.0.1 - - [24/Mar/2026 23:07:43] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:07:57,035 INFO: ACCESO: Usuario ID: 2 - Email: admin@example.com inició sesión [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\auth.py:35]
+2026-03-24 23:07:57,037 INFO: 127.0.0.1 - - [24/Mar/2026 23:07:57] "[32mPOST /security/login HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:07:57,057 ERROR: Exception on /profile [GET] [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py:875]
+Traceback (most recent call last):
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask_security\decorators.py", line 501, in decorated_view
+    return current_app.ensure_sync(fn)(*args, **kwargs)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\main.py", line 19, in profile
+    return render_template('profile.html', name = current_user.name)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\templates\profile.html", line 3, in template
+    {% block hero_class %}is-link{% endblock %
+jinja2.exceptions.TemplateSyntaxError: expected token 'end of statement block', got '%'
+2026-03-24 23:07:57,196 INFO: 127.0.0.1 - - [24/Mar/2026 23:07:57] "[35m[1mGET /profile HTTP/1.1[0m" 500 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:08:52,639 ERROR: Exception on /profile [GET] [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py:875]
+Traceback (most recent call last):
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask_security\decorators.py", line 501, in decorated_view
+    return current_app.ensure_sync(fn)(*args, **kwargs)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\main.py", line 19, in profile
+    return render_template('profile.html', name = current_user.name)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\templates\profile.html", line 3, in template
+    {% block hero_class %}is-link{% endblock %
+jinja2.exceptions.TemplateSyntaxError: expected token 'end of statement block', got '%'
+2026-03-24 23:08:52,642 INFO: 127.0.0.1 - - [24/Mar/2026 23:08:52] "[35m[1mGET /profile HTTP/1.1[0m" 500 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:10:36,483 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 23:10:36,483 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:10:36,483 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:10:36,483 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:10:36,499 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:10:36,499 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:10:36,499 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:10:36,499 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:10:36,499 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:10:36,499 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:10:36,552 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:10:36,552 INFO: [33mPress CTRL+C to quit[0m [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:11:17,477 INFO: 127.0.0.1 - - [24/Mar/2026 23:11:17] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:11:24,667 INFO: 127.0.0.1 - - [24/Mar/2026 23:11:24] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:11:54,628 WARNING: Credenciales incorrectas para el usuario nvm@gmail.com [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\auth.py:29]
+2026-03-24 23:11:54,629 INFO: 127.0.0.1 - - [24/Mar/2026 23:11:54] "[32mPOST /security/login HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:11:54,634 INFO: 127.0.0.1 - - [24/Mar/2026 23:11:54] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:12:46,529 WARNING: Credenciales incorrectas para el usuario nmena60@gmail.com [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\auth.py:29]
+2026-03-24 23:12:46,531 INFO: 127.0.0.1 - - [24/Mar/2026 23:12:46] "[32mPOST /security/login HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:12:46,537 INFO: 127.0.0.1 - - [24/Mar/2026 23:12:46] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:12:59,737 INFO: ACCESO: Usuario ID: 1 - Email: juan@example.com inició sesión [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\auth.py:35]
+2026-03-24 23:12:59,738 INFO: 127.0.0.1 - - [24/Mar/2026 23:12:59] "[32mPOST /security/login HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:12:59,745 INFO: 127.0.0.1 - - [24/Mar/2026 23:12:59] "[31m[1mGET /profile HTTP/1.1[0m" 403 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:13:16,096 INFO: 127.0.0.1 - - [24/Mar/2026 23:13:16] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:13:18,637 INFO: 127.0.0.1 - - [24/Mar/2026 23:13:18] "[32mGET /security/logout HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:13:18,642 INFO: 127.0.0.1 - - [24/Mar/2026 23:13:18] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:13:20,469 INFO: 127.0.0.1 - - [24/Mar/2026 23:13:20] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:13:33,432 INFO: ACCESO: Usuario ID: 2 - Email: admin@example.com inició sesión [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\auth.py:35]
+2026-03-24 23:13:33,433 INFO: 127.0.0.1 - - [24/Mar/2026 23:13:33] "[32mPOST /security/login HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:13:33,441 ERROR: Exception on /profile [GET] [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py:875]
+Traceback (most recent call last):
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask_security\decorators.py", line 501, in decorated_view
+    return current_app.ensure_sync(fn)(*args, **kwargs)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\main.py", line 19, in profile
+    return render_template('profile.html', name = current_user.name)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\templates\profile.html", line 3, in template
+    {% block hero_class %}is-link{% endblock %
+jinja2.exceptions.TemplateSyntaxError: expected token 'end of statement block', got '%'
+2026-03-24 23:13:33,447 INFO: 127.0.0.1 - - [24/Mar/2026 23:13:33] "[35m[1mGET /profile HTTP/1.1[0m" 500 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:15:01,290 INFO: 127.0.0.1 - - [24/Mar/2026 23:15:01] "GET /profile HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:15:23,133 INFO: 127.0.0.1 - - [24/Mar/2026 23:15:23] "[32mGET /security/logout HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:15:23,140 INFO: 127.0.0.1 - - [24/Mar/2026 23:15:23] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:15:24,696 INFO: 127.0.0.1 - - [24/Mar/2026 23:15:24] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:15:27,946 INFO: 127.0.0.1 - - [24/Mar/2026 23:15:27] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:15:28,676 WARNING: Credenciales incorrectas para el usuario  [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\auth.py:29]
+2026-03-24 23:15:28,678 INFO: 127.0.0.1 - - [24/Mar/2026 23:15:28] "[32mPOST /security/login HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:15:28,681 INFO: 127.0.0.1 - - [24/Mar/2026 23:15:28] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:15:52,384 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 23:15:52,388 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:15:52,389 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:15:52,393 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:15:52,394 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:15:52,394 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:15:52,395 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:15:52,395 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:15:52,395 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:15:52,397 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:15:52,445 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:15:52,445 INFO: [33mPress CTRL+C to quit[0m [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:15:56,469 INFO: 127.0.0.1 - - [24/Mar/2026 23:15:56] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:15:58,860 INFO: 127.0.0.1 - - [24/Mar/2026 23:15:58] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:16:03,969 INFO: 127.0.0.1 - - [24/Mar/2026 23:16:03] "GET /security/register HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:16:05,367 INFO: 127.0.0.1 - - [24/Mar/2026 23:16:05] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:16:07,000 INFO: 127.0.0.1 - - [24/Mar/2026 23:16:07] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:16:08,140 INFO: 127.0.0.1 - - [24/Mar/2026 23:16:08] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:16:16,491 INFO: 127.0.0.1 - - [24/Mar/2026 23:16:16] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:17:12,687 INFO: 127.0.0.1 - - [24/Mar/2026 23:17:12] "GET /security/register HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:17:14,044 INFO: 127.0.0.1 - - [24/Mar/2026 23:17:14] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:17:29,373 INFO: 127.0.0.1 - - [24/Mar/2026 23:17:29] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:19:26,368 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 23:19:26,372 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:19:26,374 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:19:26,376 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:19:26,377 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:19:26,377 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:19:26,378 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:19:26,378 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:19:26,379 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:19:26,380 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:19:26,422 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:19:26,422 INFO: [33mPress CTRL+C to quit[0m [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:19:52,630 INFO: 127.0.0.1 - - [24/Mar/2026 23:19:52] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:21:09,933 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 23:21:09,937 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:21:09,939 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:21:09,943 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:21:09,944 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:21:09,944 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:21:09,945 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:21:09,945 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:21:09,947 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:21:09,948 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:21:10,004 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:21:10,004 INFO: [33mPress CTRL+C to quit[0m [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:21:14,666 INFO: 127.0.0.1 - - [24/Mar/2026 23:21:14] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:21:25,451 INFO: 127.0.0.1 - - [24/Mar/2026 23:21:25] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:21:56,191 INFO: 127.0.0.1 - - [24/Mar/2026 23:21:56] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:23:19,381 INFO: --- Inicio de la aplicacion --- [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\__init__.py:33]
+2026-03-24 23:23:19,385 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:23:19,387 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:23:19,389 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:23:19,390 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:23:19,390 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:23:19,391 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:23:19,391 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:23:19,392 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:23:19,393 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'> [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\passlib\registry.py:294]
+2026-03-24 23:23:19,438 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:23:19,438 INFO: [33mPress CTRL+C to quit[0m [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:23:25,801 INFO: 127.0.0.1 - - [24/Mar/2026 23:23:25] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:23:43,160 INFO: 127.0.0.1 - - [24/Mar/2026 23:23:43] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:23:55,638 INFO: ACCESO: Usuario ID: 2 - Email: admin@example.com inició sesión [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\auth.py:35]
+2026-03-24 23:23:55,639 INFO: 127.0.0.1 - - [24/Mar/2026 23:23:55] "[32mPOST /security/login HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:23:55,654 INFO: 127.0.0.1 - - [24/Mar/2026 23:23:55] "GET /profile HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:24:10,330 INFO: 127.0.0.1 - - [24/Mar/2026 23:24:10] "[32mGET /security/logout HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:24:10,335 INFO: 127.0.0.1 - - [24/Mar/2026 23:24:10] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:24:12,829 INFO: 127.0.0.1 - - [24/Mar/2026 23:24:12] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:24:21,252 WARNING: Credenciales incorrectas para el usuario nvm@gmail.com [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\auth.py:29]
+2026-03-24 23:24:21,254 INFO: 127.0.0.1 - - [24/Mar/2026 23:24:21] "[32mPOST /security/login HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:24:21,259 INFO: 127.0.0.1 - - [24/Mar/2026 23:24:21] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:24:34,241 INFO: 127.0.0.1 - - [24/Mar/2026 23:24:34] "GET /security/register HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:24:44,928 WARNING: El usuario nmena60@gmail.com ya existe [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\project\auth.py:53]
+2026-03-24 23:24:44,929 INFO: 127.0.0.1 - - [24/Mar/2026 23:24:44] "[32mPOST /security/register HTTP/1.1[0m" 302 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:24:44,934 INFO: 127.0.0.1 - - [24/Mar/2026 23:24:44] "GET /security/register HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:24:49,907 INFO: 127.0.0.1 - - [24/Mar/2026 23:24:49] "GET /security/login HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
+2026-03-24 23:25:04,998 INFO: 127.0.0.1 - - [24/Mar/2026 23:25:04] "GET / HTTP/1.1" 200 - [in C:\Users\villa\Documents\ProyectosSeguridad\flask_auth_app\.env\lib\site-packages\werkzeug\_internal.py:97]
